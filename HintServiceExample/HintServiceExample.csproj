@@ -25,13 +25,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Northwood.LabAPI" Version="$(LabAPIVersion)" IncludeAssets="compile" PrivateAssets="all" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Reference Include="Assembly-CSharp">
-      <HintPath>..\Dependencies\Assembly-CSharp.dll</HintPath>
-    </Reference>
+    <Reference Include="Northwood.SCPSL" HintPath="..\Dependencies\Northwood.SCPSL.dll" Private="False" />
+    <Reference Include="LabApi" HintPath="..\Dependencies\LabApi.dll" Private="False" />
     <Reference Include="UnityEngine.CoreModule" HintPath="..\Dependencies\UnityEngine.CoreModule.dll" Private="False" />
     <Reference Include="Exiled.API" HintPath="..\Dependencies\Exiled.API.dll" Private="False" />
   </ItemGroup>
